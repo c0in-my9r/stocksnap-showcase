@@ -1,16 +1,14 @@
 # StockSnap
 
-> A sanitized product case study about capturing an out-of-stock item quickly and turning it into an accurate ordering task.
+I started StockSnap with a pretty simple question: if I notice an empty box in the middle of a shift, can I get it onto the order list before I get pulled away?
 
 ![Illustrated StockSnap workflow using fictional data](assets/stocksnap-workflow.svg)
 
-## The problem
+## Why I built it
 
-During a busy shift, a worker can notice an empty product box long before there is time to stop, find a form, and enter every detail. Notes, texts, photos, and memory then become separate systems. The useful question was:
+It’s easy to take a picture of an empty box and tell yourself you’ll deal with it later. Then the photo is on your phone, somebody else has a note, and whoever places the order has to piece it all together. I wanted one quick way to capture it and give the next person enough detail to act.
 
-> How can someone capture what they saw in seconds, review the important details, and leave the ordering list better than they found it?
-
-## The focused workflow
+## From empty box to order list
 
 1. Photograph the item or scan its barcode.
 2. Review the suggested name, brand, category, and quantity.
@@ -20,7 +18,7 @@ During a busy shift, a worker can notice an empty product box long before there 
 
 The illustration uses a fictional store and product. No workplace, customer, or live inventory information is included.
 
-## My contribution
+## What I worked on
 
 - Identified and framed the operational problem.
 - Defined a phone-first capture-to-order workflow.
@@ -39,9 +37,8 @@ The illustration uses a fictional store and product. No workplace, customer, or 
 
 More detail is in [the design decisions](docs/DESIGN_DECISIONS.md), and a fictional record is provided in [sample-data/example-order.json](sample-data/example-order.json).
 
-## Current status
+## What still needs testing
 
 This repository is a portfolio case study, not the full application and not a public production deployment. It demonstrates the problem framing and intended workflow. Camera behavior, barcode/photo recognition, signed-in collaboration, recovery, and end-to-end sync still require testing in the target device and environment before any production claim.
 
 The original development repository remains private. This public repository contains no credentials, private source tree, customer data, employer details, or live service configuration.
-
