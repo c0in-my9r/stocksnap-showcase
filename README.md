@@ -2,6 +2,8 @@
 
 I started StockSnap with a pretty simple question: if I notice an empty box in the middle of a shift, can I get it onto the order list before I get pulled away?
 
+**Status:** prototype · retail workflow design · private application
+
 ![StockSnap capture-to-order workflow using fictional data](assets/stocksnap-showcase.jpg)
 
 ## Why I built it
@@ -37,8 +39,16 @@ The illustration uses a fictional store and product. No workplace, customer, or 
 
 More detail is in [the design decisions](docs/DESIGN_DECISIONS.md), and a fictional record is provided in [sample-data/example-order.json](sample-data/example-order.json).
 
-## What still needs testing
+## How to evaluate the workflow
+
+Start with the [design decisions](docs/DESIGN_DECISIONS.md) and [fictional sample record](sample-data/example-order.json). The intended result is one reviewable ordering record, not just a saved photo. The key design tradeoff is speed versus reliable identification: suggestions must remain editable, and local saves must be distinguished from team synchronization.
+
+## Project status and limitations
 
 This repository is a portfolio case study, not the full application and not a public production deployment. It demonstrates the problem framing and intended workflow. Camera behavior, barcode/photo recognition, signed-in collaboration, recovery, and end-to-end sync still require testing in the target device and environment before any production claim.
 
 The original development repository remains private. This public repository contains no credentials, private source tree, customer data, employer details, or live service configuration.
+
+## More of my work
+
+[Portfolio](https://jay-clites-work-archive.the-fi9der.chatgpt.site) · [GitHub profile](https://github.com/c0in-my9r) · [LinkedIn](https://www.linkedin.com/in/justin-clites/)
