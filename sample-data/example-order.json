@@ -1,0 +1,16 @@
+{
+  "store": "Demo Market",
+  "product": {
+    "name": "Sparkling Coconut Water",
+    "brand": "Sample Coast",
+    "category": "Beverages",
+    "barcode": "000000000000"
+  },
+  "observation": {
+    "quantity_requested": 2,
+    "note": "Display box is empty; verify back-room stock before ordering.",
+    "source": "fictional portfolio example"
+  },
+  "status": "needs_review"
+}
+
