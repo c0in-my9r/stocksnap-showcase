@@ -2,7 +2,7 @@
 
 I started StockSnap with a pretty simple question: if I notice an empty box in the middle of a shift, can I get it onto the order list before I get pulled away?
 
-![Illustrated StockSnap workflow using fictional data](assets/stocksnap-workflow.svg)
+![StockSnap capture-to-order workflow using fictional data](assets/stocksnap-showcase.jpg)
 
 ## Why I built it
 
